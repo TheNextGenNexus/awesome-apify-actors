@@ -244,6 +244,7 @@ Maintained by [NexGenData](https://thenextgennexus.com/) — the team behind 470
 - [Youtube Scraper (Pay Per Result)](https://apify.com/apidojo/youtube-scraper?fpr=2ayu9b) — Experience unparalleled efficiency and depth with its ultra-fast capabilities in searching, URL, playlist, channel. `@apidojo`
 - [Youtube Transcripts](https://apify.com/karamelo/youtube-transcripts?fpr=2ayu9b) — Extract 1 transcript or 1000s of YouTube transcripts fast. `@karamelo`
 - [YouTube Video Transcript](https://apify.com/starvibe/youtube-video-transcript?fpr=2ayu9b) — This Apify Actor extracts full transcripts (with timestamps) and metadata from YouTube videos, including title, description. `@starvibe`
+- [YouTube Transcript Scraper & API](https://apify.com/plainprobe/youtube-transcript-ai?fpr=2ayu9b) — Transcripts of videos, playlists, channels or searches as clean text, timestamped segments and RAG chunks with chapters. `@plainprobe`
 
 ## Reddit
 
